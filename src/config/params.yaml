@@ -1,0 +1,50 @@
+# Configuration for the BCI Emotion Recognition Pipeline
+
+denoising:
+  sfreq: 128.0
+  notch_freq: 50.0
+  ica_n_components: 15
+  random_state: 42
+
+augmentation:
+  time_warp_sigma: 0.1
+  noise_level: 0.01
+  scaling_factor: 0.1
+  target_class: 1  # Positive emotion class
+  random_state: 42
+
+features:
+  sfreq: 128.0
+  bands:
+    delta: [0.5, 4]
+    theta: [4, 8]
+    alpha: [8, 13]
+    beta: [13, 30]
+    gamma: [30, 45]
+  relative: true
+  n_fft: 256
+
+model:
+  dropout_rate: 0.5
+  kernel_length: 64
+  F1: 8
+  D: 2
+  F2: 16
+
+training:
+  learning_rate: 1e-3
+  batch_size: 32
+  epochs: 100
+  patience: 10
+
+evaluation:
+  metrics:
+    accuracy: "accuracy"
+    f1: "f1_macro"
+    precision: "precision_macro"
+    recall: "recall_macro"
+
+cross_validation:
+  return_estimator: true
+  return_train_score: true
+  n_jobs: -1

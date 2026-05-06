@@ -1,0 +1,44 @@
+{
+  "top_features": [
+    {
+      "feature": "feature_1274",
+      "score": 0.02017040538977501
+    },
+    {
+      "feature": "feature_1439",
+      "score": 0.019874985479937365
+    },
+    {
+      "feature": "feature_1449",
+      "score": 0.018332431650158652
+    },
+    {
+      "feature": "feature_165",
+      "score": 0.017078502303551558
+    },
+    {
+      "feature": "feature_1504",
+      "score": 0.01530581740008003
+    },
+    {
+      "feature": "feature_1299",
+      "score": 0.015028231124543285
+    },
+    {
+      "feature": "feature_1289",
+      "score": 0.013519890429241992
+    },
+    {
+      "feature": "feature_2",
+      "score": 0.01344448520871541
+    },
+    {
+      "feature": "feature_160",
+      "score": 0.013397874439038367
+    },
+    {
+      "feature": "feature_1580",
+      "score": 0.013188034360501519
+    }
+  ]
+}

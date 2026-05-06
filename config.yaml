@@ -9,6 +9,26 @@
 use_dataset: kaggle_temp  # Prof. Bird's EEG Emotion Dataset (publicly available)
 
 # -------------------------
+# High-level execution configuration
+# -------------------------
+
+# pipeline_type is the authoritative switch.
+# pipeline_mode is kept only for backward compatibility.
+pipeline_type: phase2
+
+# Model type:
+#   - classical: scikit-learn / XGBoost models
+#   - dl: deep learning models (TensorFlow / PyTorch)
+model_type: classical
+
+# Device control:
+#   - true: enable automation / IoT control (when supported by pipeline)
+#   - false: disable all device control, run inference/evaluation only
+device_control: true
+
+pipeline_mode: phase2
+
+# -------------------------
 # Global settings that affect the entire pipeline
 # -------------------------
 global:
@@ -20,6 +40,13 @@ global:
   per_channel_normalization: true   # Whether to normalize each EEG channel separately
   scaling: standard                 # Options: standard, minmax, none
   random_state: 42                  # <--- ADDED: Seed for reproducibility
+
+# -------------------------
+# EVALUATION SETTINGS
+# -------------------------
+evaluation:
+  mode: "losocv"
+  losocv_only: true
 
 # -------------------------
 # Cross-Dataset Mode (disabled - Advanced feature)
@@ -123,6 +150,7 @@ models:
   svm: false  # DISABLED: Too slow with 2548 features (takes hours)
   random_forest: true
   xgboost: true
+  eegnet: false  # Deep learning model (requires raw EEG data, TensorFlow)
   xgboost_subsample: 0.3  # Fraction of training data to use for XGBoost (for speed)
   svm_params:            # Hyperparameters for GridSearch
     C: [1]  # Reduced from [0.1, 1, 10]
@@ -171,3 +199,65 @@ music_folders:
   happy: "music/positive"
   neutral: "music/neutral"
   negative: "music/negative"
+
+# ==================================================
+# PHASE-2 (Deep Learning + Automation / IoT Control)
+# ==================================================
+phase2:
+  enabled: true
+
+  use_automation_mapping: true
+
+  # Phase-2 requires a RAW EEG dataset (e.g., DEAP/SEED) with:
+  # datasets.<key>.format: raw
+  # datasets.<key>.sampling_rate: <Hz>
+
+  windowing:
+    window_seconds: 2.0
+    step_seconds: 0.5
+
+  time_frequency:
+    method: stft
+    nperseg: 128
+    noverlap: 96
+    nfft: 256
+    log_power: true
+
+  model:
+    # If set, loads an existing tf.keras model from disk.
+    # Otherwise, builds a small CNN (demo) for experimentation.
+    load_path: null
+    learning_rate: 0.001
+    # Optional: explicit class names in the order of model outputs
+    # If omitted, emotion_to_command keys are used as a fallback.
+    class_names: null
+
+  # Symbolic mapping: emotion -> mechanical hand command
+  # (not direct prosthetic control)
+  emotion_to_command:
+    positive:
+      command: "HAND_OPEN"
+      payload: { speed: 0.7 }
+    neutral:
+      command: "HAND_STOP"
+      payload: {}
+    negative:
+      command: "HAND_CLOSE"
+      payload: { speed: 0.5 }
+
+  # IoT transport (HTTP POST JSON)
+  iot:
+    # If false, AutomationController runs in mock/print mode
+    enabled: true
+    mode: "http"                # "http" or "mqtt"
+    base_url: "http://127.0.0.1:8080"
+    command_path: "/command"
+    timeout_seconds: 2.0
+    mqtt_broker: "127.0.0.1"    # For MQTT mode
+    mqtt_port: 1883
+    mqtt_topic: "bci/hand/command"
+
+  # Runtime safety controls for real device automation.
+  control:
+    command_cooldown_seconds: 0.75
+    deduplicate_commands: true

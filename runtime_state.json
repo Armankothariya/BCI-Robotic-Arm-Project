@@ -1,0 +1,611 @@
+{
+  "confidence_threshold": 0.5,
+  "last_emotion": "NEUTRAL",
+  "confidence": 0.9625292283187998,
+  "last_update_time": "2026-05-05T11:43:09.118945",
+  "log": [
+    {
+      "time": "2026-05-02T13:32:02.565067",
+      "emotion": "POSITIVE",
+      "confidence": 0.9901252810531496,
+      "inference_time_ms": 181.32209999021143
+    },
+    {
+      "time": "2026-05-02T13:32:06.397635",
+      "emotion": "POSITIVE",
+      "confidence": 0.9332816888045528,
+      "inference_time_ms": 278.3071000012569
+    },
+    {
+      "time": "2026-05-02T13:32:09.961340",
+      "emotion": "POSITIVE",
+      "confidence": 1.0,
+      "inference_time_ms": 221.8206999823451
+    },
+    {
+      "time": "2026-05-02T13:32:13.295121",
+      "emotion": "POSITIVE",
+      "confidence": 0.9972358060013318,
+      "inference_time_ms": 197.79290002770722
+    },
+    {
+      "time": "2026-05-02T13:32:16.095234",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9560578131659905,
+      "inference_time_ms": 158.3894999930635
+    },
+    {
+      "time": "2026-05-02T13:32:19.172137",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9820455731505677,
+      "inference_time_ms": 202.55400001769885
+    },
+    {
+      "time": "2026-05-02T13:32:22.129610",
+      "emotion": "NEGATIVE",
+      "confidence": 1.0,
+      "inference_time_ms": 168.6727000051178
+    },
+    {
+      "time": "2026-05-02T13:32:26.607347",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9396689589006141,
+      "inference_time_ms": 276.4180000522174
+    },
+    {
+      "time": "2026-05-02T13:32:29.594941",
+      "emotion": "NEUTRAL",
+      "confidence": 0.6753948798808067,
+      "inference_time_ms": 192.90219998219982
+    },
+    {
+      "time": "2026-05-02T13:32:32.575628",
+      "emotion": "NEUTRAL",
+      "confidence": 0.997,
+      "inference_time_ms": 191.2284999853
+    },
+    {
+      "time": "2026-05-02T13:32:35.513318",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9975,
+      "inference_time_ms": 191.74729997757822
+    },
+    {
+      "time": "2026-05-02T13:32:38.369001",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9935594496415929,
+      "inference_time_ms": 188.28299996675923
+    },
+    {
+      "time": "2026-05-02T13:32:41.084080",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9675226954571307,
+      "inference_time_ms": 166.12040001200512
+    },
+    {
+      "time": "2026-05-02T13:32:43.994475",
+      "emotion": "NEGATIVE",
+      "confidence": 0.98875,
+      "inference_time_ms": 264.9474999634549
+    },
+    {
+      "time": "2026-05-02T13:32:48.409917",
+      "emotion": "NEUTRAL",
+      "confidence": 0.8933333333333333,
+      "inference_time_ms": 151.70429996214807
+    },
+    {
+      "time": "2026-05-02T13:32:51.823229",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9208431166580046,
+      "inference_time_ms": 188.4004999883473
+    },
+    {
+      "time": "2026-05-02T13:32:55.153344",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9957593116046176,
+      "inference_time_ms": 234.73749996628612
+    },
+    {
+      "time": "2026-05-02T13:32:58.723403",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9849999999999999,
+      "inference_time_ms": 181.24100001296028
+    },
+    {
+      "time": "2026-05-02T13:33:01.583395",
+      "emotion": "NEGATIVE",
+      "confidence": 0.995,
+      "inference_time_ms": 199.68459999654442
+    },
+    {
+      "time": "2026-05-02T13:33:05.298728",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9795504622568744,
+      "inference_time_ms": 201.03090000338852
+    },
+    {
+      "time": "2026-05-02T13:33:08.024459",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9323809523809523,
+      "inference_time_ms": 165.30120000243187
+    },
+    {
+      "time": "2026-05-02T13:33:10.825025",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9771637141087064,
+      "inference_time_ms": 183.84240003069863
+    },
+    {
+      "time": "2026-05-02T13:33:13.517067",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9866748852288397,
+      "inference_time_ms": 169.71779998857528
+    },
+    {
+      "time": "2026-05-02T13:33:16.247071",
+      "emotion": "NEGATIVE",
+      "confidence": 0.8753806546163291,
+      "inference_time_ms": 143.93439999548718
+    },
+    {
+      "time": "2026-05-02T13:33:19.072532",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9807484735353943,
+      "inference_time_ms": 180.0408000126481
+    },
+    {
+      "time": "2026-05-02T13:33:21.788381",
+      "emotion": "POSITIVE",
+      "confidence": 0.9975,
+      "inference_time_ms": 175.9265000000596
+    },
+    {
+      "time": "2026-05-02T13:33:24.612731",
+      "emotion": "POSITIVE",
+      "confidence": 0.9662241556195797,
+      "inference_time_ms": 196.74189999932423
+    },
+    {
+      "time": "2026-05-02T13:33:27.348424",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9948752810531498,
+      "inference_time_ms": 185.30110002029687
+    },
+    {
+      "time": "2026-05-02T13:33:30.176137",
+      "emotion": "NEUTRAL",
+      "confidence": 0.993,
+      "inference_time_ms": 156.6968999686651
+    },
+    {
+      "time": "2026-05-02T13:33:32.971092",
+      "emotion": "POSITIVE",
+      "confidence": 0.9982086143864831,
+      "inference_time_ms": 165.93320004176348
+    },
+    {
+      "time": "2026-05-02T13:33:35.793016",
+      "emotion": "POSITIVE",
+      "confidence": 0.9952290646681141,
+      "inference_time_ms": 212.02039998024702
+    },
+    {
+      "time": "2026-05-02T13:33:38.532033",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9050384287506996,
+      "inference_time_ms": 164.59780000150204
+    },
+    {
+      "time": "2026-05-02T13:33:41.458236",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9902567270836474,
+      "inference_time_ms": 164.7763000219129
+    },
+    {
+      "time": "2026-05-02T13:33:44.197254",
+      "emotion": "NEGATIVE",
+      "confidence": 1.0,
+      "inference_time_ms": 171.855200023856
+    },
+    {
+      "time": "2026-05-02T13:33:47.066034",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9848226998580343,
+      "inference_time_ms": 163.87260000919923
+    },
+    {
+      "time": "2026-05-02T13:33:49.762601",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9853142345343899,
+      "inference_time_ms": 156.76909999456257
+    },
+    {
+      "time": "2026-05-02T13:33:52.577081",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9725015700895344,
+      "inference_time_ms": 150.8140999940224
+    },
+    {
+      "time": "2026-05-02T13:33:55.408388",
+      "emotion": "NEGATIVE",
+      "confidence": 1.0,
+      "inference_time_ms": 164.1576000256464
+    },
+    {
+      "time": "2026-05-02T13:33:58.788235",
+      "emotion": "NEUTRAL",
+      "confidence": 1.0,
+      "inference_time_ms": 186.36049999622628
+    },
+    {
+      "time": "2026-05-02T13:34:01.516213",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9998752810531498,
+      "inference_time_ms": 161.34349995991215
+    },
+    {
+      "time": "2026-05-02T13:34:04.470131",
+      "emotion": "NEUTRAL",
+      "confidence": 1.0,
+      "inference_time_ms": 142.74290000321344
+    },
+    {
+      "time": "2026-05-05T11:30:08.929686",
+      "emotion": "NEUTRAL",
+      "confidence": 1.0,
+      "inference_time_ms": 209.87209992017597
+    },
+    {
+      "time": "2026-05-05T11:30:11.907555",
+      "emotion": "NEUTRAL",
+      "confidence": 0.7929937741710721,
+      "inference_time_ms": 115.74739997740835
+    },
+    {
+      "time": "2026-05-05T11:30:14.568816",
+      "emotion": "POSITIVE",
+      "confidence": 0.9664586224116714,
+      "inference_time_ms": 129.96080005541444
+    },
+    {
+      "time": "2026-05-05T11:30:17.530219",
+      "emotion": "POSITIVE",
+      "confidence": 0.8902499999999999,
+      "inference_time_ms": 118.24059998616576
+    },
+    {
+      "time": "2026-05-05T11:30:20.746685",
+      "emotion": "NEUTRAL",
+      "confidence": 1.0,
+      "inference_time_ms": 145.04410000517964
+    },
+    {
+      "time": "2026-05-05T11:30:24.067119",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9843752810531499,
+      "inference_time_ms": 150.50009998958558
+    },
+    {
+      "time": "2026-05-05T11:30:27.342630",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9625292283187998,
+      "inference_time_ms": 149.21519998461008
+    },
+    {
+      "time": "2026-05-05T11:30:30.776743",
+      "emotion": "POSITIVE",
+      "confidence": 0.7776153227785766,
+      "inference_time_ms": 146.70140005182475
+    },
+    {
+      "time": "2026-05-05T11:30:34.134897",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9629445621956964,
+      "inference_time_ms": 143.85089999996126
+    },
+    {
+      "time": "2026-05-05T11:30:38.049176",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9924001566750401,
+      "inference_time_ms": 282.9155999934301
+    },
+    {
+      "time": "2026-05-05T11:30:41.903643",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9846883344873315,
+      "inference_time_ms": 181.31750007160008
+    },
+    {
+      "time": "2026-05-05T11:30:45.779545",
+      "emotion": "POSITIVE",
+      "confidence": 1.0,
+      "inference_time_ms": 178.1866999808699
+    },
+    {
+      "time": "2026-05-05T11:30:51.061339",
+      "emotion": "NEGATIVE",
+      "confidence": 0.6280950168790056,
+      "inference_time_ms": 169.96959992684424
+    },
+    {
+      "time": "2026-05-05T11:30:56.867723",
+      "emotion": "NEUTRAL",
+      "confidence": 1.0,
+      "inference_time_ms": 888.6588000459597
+    },
+    {
+      "time": "2026-05-05T11:31:01.426436",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9934536324159127,
+      "inference_time_ms": 274.7924999566749
+    },
+    {
+      "time": "2026-05-05T11:31:08.454922",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9438719626351793,
+      "inference_time_ms": 377.45549995452166
+    },
+    {
+      "time": "2026-05-05T11:31:13.258017",
+      "emotion": "NEGATIVE",
+      "confidence": 1.0,
+      "inference_time_ms": 175.12509995140135
+    },
+    {
+      "time": "2026-05-05T11:31:17.673793",
+      "emotion": "POSITIVE",
+      "confidence": 0.9776547446443069,
+      "inference_time_ms": 256.0745000373572
+    },
+    {
+      "time": "2026-05-05T11:31:21.308423",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9884021748851055,
+      "inference_time_ms": 170.04870006348938
+    },
+    {
+      "time": "2026-05-05T11:31:27.138864",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9892794589309019,
+      "inference_time_ms": 836.635599960573
+    },
+    {
+      "time": "2026-05-05T11:31:31.990469",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9882142857142857,
+      "inference_time_ms": 329.6916999388486
+    },
+    {
+      "time": "2026-05-05T11:31:37.676176",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9098399195625969,
+      "inference_time_ms": 795.925399987027
+    },
+    {
+      "time": "2026-05-05T11:31:43.321902",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9911952386351426,
+      "inference_time_ms": 374.2692000232637
+    },
+    {
+      "time": "2026-05-05T11:31:47.892360",
+      "emotion": "NEGATIVE",
+      "confidence": 0.979918813391458,
+      "inference_time_ms": 212.62270002625883
+    },
+    {
+      "time": "2026-05-05T11:31:54.391916",
+      "emotion": "NEGATIVE",
+      "confidence": 0.99625,
+      "inference_time_ms": 270.53870004601777
+    },
+    {
+      "time": "2026-05-05T11:31:59.595206",
+      "emotion": "POSITIVE",
+      "confidence": 0.974134724692194,
+      "inference_time_ms": 190.9855999983847
+    },
+    {
+      "time": "2026-05-05T11:32:03.768352",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9780096899224806,
+      "inference_time_ms": 221.68009995948523
+    },
+    {
+      "time": "2026-05-05T11:32:07.461640",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9354166666666666,
+      "inference_time_ms": 156.02650004439056
+    },
+    {
+      "time": "2026-05-05T11:32:11.279653",
+      "emotion": "POSITIVE",
+      "confidence": 0.9029225427514814,
+      "inference_time_ms": 149.4825000409037
+    },
+    {
+      "time": "2026-05-05T11:32:15.246512",
+      "emotion": "POSITIVE",
+      "confidence": 0.9999001566750401,
+      "inference_time_ms": 180.12239993549883
+    },
+    {
+      "time": "2026-05-05T11:32:18.853104",
+      "emotion": "POSITIVE",
+      "confidence": 1.0,
+      "inference_time_ms": 193.23470001108944
+    },
+    {
+      "time": "2026-05-05T11:32:22.864067",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9890000000000001,
+      "inference_time_ms": 156.2374000204727
+    },
+    {
+      "time": "2026-05-05T11:32:26.540348",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9944011026493937,
+      "inference_time_ms": 196.11859996803105
+    },
+    {
+      "time": "2026-05-05T11:32:30.194533",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9975,
+      "inference_time_ms": 181.3340000808239
+    },
+    {
+      "time": "2026-05-05T11:32:34.270562",
+      "emotion": "NEUTRAL",
+      "confidence": 1.0,
+      "inference_time_ms": 209.56180000212044
+    },
+    {
+      "time": "2026-05-05T11:32:37.799501",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9634035781436034,
+      "inference_time_ms": 173.1316999066621
+    },
+    {
+      "time": "2026-05-05T11:32:42.338560",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9951806627984183,
+      "inference_time_ms": 537.5896999612451
+    },
+    {
+      "time": "2026-05-05T11:32:45.445063",
+      "emotion": "POSITIVE",
+      "confidence": 0.96063594203396,
+      "inference_time_ms": 128.74260009266436
+    },
+    {
+      "time": "2026-05-05T11:32:49.069719",
+      "emotion": "NEGATIVE",
+      "confidence": 1.0,
+      "inference_time_ms": 127.9426000546664
+    },
+    {
+      "time": "2026-05-05T11:32:52.858132",
+      "emotion": "NEUTRAL",
+      "confidence": 0.8865000000000001,
+      "inference_time_ms": 259.5553999999538
+    },
+    {
+      "time": "2026-05-05T11:32:56.862631",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9906666666666668,
+      "inference_time_ms": 113.78619994502515
+    },
+    {
+      "time": "2026-05-05T11:33:00.887067",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9982086143864831,
+      "inference_time_ms": 251.94220000412315
+    },
+    {
+      "time": "2026-05-05T11:33:04.849242",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9975,
+      "inference_time_ms": 212.34279999043792
+    },
+    {
+      "time": "2026-05-05T11:33:08.672751",
+      "emotion": "POSITIVE",
+      "confidence": 0.9907764073264929,
+      "inference_time_ms": 260.54950000252575
+    },
+    {
+      "time": "2026-05-05T11:33:12.573981",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9998752810531498,
+      "inference_time_ms": 177.89189994800836
+    },
+    {
+      "time": "2026-05-05T11:33:16.699143",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9716267243198008,
+      "inference_time_ms": 215.6256000744179
+    },
+    {
+      "time": "2026-05-05T11:33:20.268495",
+      "emotion": "POSITIVE",
+      "confidence": 0.9509108176558505,
+      "inference_time_ms": 153.3093999605626
+    },
+    {
+      "time": "2026-05-05T11:33:23.884416",
+      "emotion": "NEGATIVE",
+      "confidence": 0.9496122911691508,
+      "inference_time_ms": 145.93480003532022
+    },
+    {
+      "time": "2026-05-05T11:33:27.287094",
+      "emotion": "POSITIVE",
+      "confidence": 0.9857334900083735,
+      "inference_time_ms": 125.57899998500943
+    },
+    {
+      "time": "2026-05-05T11:33:31.079933",
+      "emotion": "POSITIVE",
+      "confidence": 0.7565531191308102,
+      "inference_time_ms": 289.930299972184
+    },
+    {
+      "time": "2026-05-05T11:33:34.565608",
+      "emotion": "POSITIVE",
+      "confidence": 0.9367468809462508,
+      "inference_time_ms": 184.1664999956265
+    },
+    {
+      "time": "2026-05-05T11:33:39.064202",
+      "emotion": "POSITIVE",
+      "confidence": 0.9998752810531498,
+      "inference_time_ms": 296.5892000356689
+    },
+    {
+      "time": "2026-05-05T11:42:52.470820",
+      "emotion": "NEUTRAL",
+      "confidence": 1.0,
+      "inference_time_ms": 143.0639000609517
+    },
+    {
+      "time": "2026-05-05T11:42:55.265727",
+      "emotion": "NEUTRAL",
+      "confidence": 0.7929937741710721,
+      "inference_time_ms": 129.45670005865395
+    },
+    {
+      "time": "2026-05-05T11:42:58.234334",
+      "emotion": "POSITIVE",
+      "confidence": 0.9664586224116714,
+      "inference_time_ms": 132.91770010255277
+    },
+    {
+      "time": "2026-05-05T11:43:00.968053",
+      "emotion": "POSITIVE",
+      "confidence": 0.8902499999999999,
+      "inference_time_ms": 120.84820005111396
+    },
+    {
+      "time": "2026-05-05T11:43:03.683791",
+      "emotion": "NEUTRAL",
+      "confidence": 1.0,
+      "inference_time_ms": 98.37220003828406
+    },
+    {
+      "time": "2026-05-05T11:43:06.602347",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9843752810531499,
+      "inference_time_ms": 117.3244999954477
+    },
+    {
+      "time": "2026-05-05T11:43:09.118945",
+      "emotion": "NEUTRAL",
+      "confidence": 0.9625292283187998,
+      "inference_time_ms": 103.24680001940578
+    }
+  ],
+  "automation_enabled": true,
+  "arduino_status": "SENT_NEUTRAL",
+  "last_command": "RELAX"
+}

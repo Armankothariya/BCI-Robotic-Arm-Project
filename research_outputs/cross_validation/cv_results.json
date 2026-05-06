@@ -1,0 +1,52 @@
+{
+  "class_order": [
+    "NEGATIVE",
+    "NEUTRAL",
+    "POSITIVE"
+  ],
+  "model_key": "random_forest_losocv",
+  "folds": [
+    {
+      "fold_subject_id": 0,
+      "accuracy": 0.9812206572769953
+    },
+    {
+      "fold_subject_id": 1,
+      "accuracy": 0.9812206572769953
+    },
+    {
+      "fold_subject_id": 2,
+      "accuracy": 0.9859154929577465
+    },
+    {
+      "fold_subject_id": 3,
+      "accuracy": 0.9953051643192489
+    },
+    {
+      "fold_subject_id": 4,
+      "accuracy": 0.9812206572769953
+    },
+    {
+      "fold_subject_id": 5,
+      "accuracy": 1.0
+    },
+    {
+      "fold_subject_id": 6,
+      "accuracy": 0.9859154929577465
+    },
+    {
+      "fold_subject_id": 7,
+      "accuracy": 0.9859154929577465
+    },
+    {
+      "fold_subject_id": 8,
+      "accuracy": 0.9765258215962441
+    },
+    {
+      "fold_subject_id": 9,
+      "accuracy": 0.9906103286384976
+    }
+  ],
+  "mean_accuracy": 0.9863849765258216,
+  "std_accuracy": 0.006787245208826758
+}
